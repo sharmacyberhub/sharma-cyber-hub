@@ -312,3 +312,39 @@ to{
     border-radius:50%;
     font-size:18px;
 }
+.reviews{
+    padding:70px 8%;
+    text-align:center;
+    background:white;
+}
+
+.reviews h2{
+    color:#0057ff;
+    font-size:35px;
+    margin-bottom:40px;
+}
+
+.review-box{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.review{
+    background:#f5f8ff;
+    width:280px;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.review:hover{
+    transform:translateY(-8px);
+}
+
+.review h3{
+    color:#0057ff;
+    margin-bottom:15px;
+}
